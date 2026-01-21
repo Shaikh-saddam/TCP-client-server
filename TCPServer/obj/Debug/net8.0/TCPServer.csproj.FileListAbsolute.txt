@@ -1,0 +1,14 @@
+F:\Socket-programming\TCPServer\bin\Debug\net8.0\TCPServer.exe
+F:\Socket-programming\TCPServer\bin\Debug\net8.0\TCPServer.deps.json
+F:\Socket-programming\TCPServer\bin\Debug\net8.0\TCPServer.runtimeconfig.json
+F:\Socket-programming\TCPServer\bin\Debug\net8.0\TCPServer.dll
+F:\Socket-programming\TCPServer\bin\Debug\net8.0\TCPServer.pdb
+F:\Socket-programming\TCPServer\obj\Debug\net8.0\TCPServer.GeneratedMSBuildEditorConfig.editorconfig
+F:\Socket-programming\TCPServer\obj\Debug\net8.0\TCPServer.AssemblyInfoInputs.cache
+F:\Socket-programming\TCPServer\obj\Debug\net8.0\TCPServer.AssemblyInfo.cs
+F:\Socket-programming\TCPServer\obj\Debug\net8.0\TCPServer.csproj.CoreCompileInputs.cache
+F:\Socket-programming\TCPServer\obj\Debug\net8.0\TCPServer.dll
+F:\Socket-programming\TCPServer\obj\Debug\net8.0\refint\TCPServer.dll
+F:\Socket-programming\TCPServer\obj\Debug\net8.0\TCPServer.pdb
+F:\Socket-programming\TCPServer\obj\Debug\net8.0\TCPServer.genruntimeconfig.cache
+F:\Socket-programming\TCPServer\obj\Debug\net8.0\ref\TCPServer.dll

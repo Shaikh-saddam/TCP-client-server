@@ -1,0 +1,14 @@
+F:\Socket-programming\TCPClient\bin\Debug\net8.0\TCPClient.exe
+F:\Socket-programming\TCPClient\bin\Debug\net8.0\TCPClient.deps.json
+F:\Socket-programming\TCPClient\bin\Debug\net8.0\TCPClient.runtimeconfig.json
+F:\Socket-programming\TCPClient\bin\Debug\net8.0\TCPClient.dll
+F:\Socket-programming\TCPClient\bin\Debug\net8.0\TCPClient.pdb
+F:\Socket-programming\TCPClient\obj\Debug\net8.0\TCPClient.GeneratedMSBuildEditorConfig.editorconfig
+F:\Socket-programming\TCPClient\obj\Debug\net8.0\TCPClient.AssemblyInfoInputs.cache
+F:\Socket-programming\TCPClient\obj\Debug\net8.0\TCPClient.AssemblyInfo.cs
+F:\Socket-programming\TCPClient\obj\Debug\net8.0\TCPClient.csproj.CoreCompileInputs.cache
+F:\Socket-programming\TCPClient\obj\Debug\net8.0\TCPClient.dll
+F:\Socket-programming\TCPClient\obj\Debug\net8.0\refint\TCPClient.dll
+F:\Socket-programming\TCPClient\obj\Debug\net8.0\TCPClient.pdb
+F:\Socket-programming\TCPClient\obj\Debug\net8.0\TCPClient.genruntimeconfig.cache
+F:\Socket-programming\TCPClient\obj\Debug\net8.0\ref\TCPClient.dll
